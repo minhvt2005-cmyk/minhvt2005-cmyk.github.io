@@ -5,7 +5,8 @@ const projects=[
  meta:"Individual · Hoang Tuan Minh · 20 September 2024 · 83.5/100 (HD)",
  summary:"Compared DSV and ZIM for a Canadian machinery importer shipping LCL from Italy and Poland, then redesigned the weakest lane.",
  m:[["USD 2,104","landed cost, 25 days on the new Poland route (vs USD 2,361, 32 days)"],["≤ 7 days","DHL express option at USD 3.72–4.24/kg"]],
- chips:["Landed cost","Route & carrier selection","Incoterms","Excel"],
+ chips:["Landed cost", "Route & carrier selection", "Incoterms risk"],
+ tools:["Excel", "Landed-cost model", "Carrier benchmarking", "Risk mapping"],
  challenge:"Ferntree Equipment & Distribution, a forestry and farm machinery importer in Guelph, Canada, buys from Genoa and Naples (Italy) and Gdansk (Poland) under EXW terms, shipping CAD 84,000 LCL consignments through DSV and ZIM, with air freight as backup.",
  role:"Individual report: service comparison, risk analysis and a full logistics plan.",
  approach:["Built a leg-by-leg landed cost for every route: pre-carriage, origin and destination local charges (THC, B/L, VGM, AMS, CFS, D/O), ocean freight, rail to Toronto and 110% CIF insurance.","Compared transit time, transshipment points and carrier models (asset-based ZIM vs non-asset DSV).","Mapped national risks (Canadian rail strikes) and global risks (Red Sea diversions, conflict near Haifa, congestion at Hamburg and Genoa)."],
@@ -22,7 +23,8 @@ const projects=[
  meta:"Individual · Hoang Tuan Minh · 1 December 2024 · 16.5/20 (HD) · plus team OMS plan, January 2025, 40.5/50 (HD)",
  summary:"Designed IoT reefer containers that technicians can adjust remotely, for the two riskiest legs of a vaccine cold chain.",
  m:[["USD 1.18M","capital plan for 100 smart containers"],["18 months","four-phase rollout, starting with a 10-container pilot"]],
- chips:["Cold chain","IoT architecture","Implementation planning","OMS"],
+ chips:["Cold chain", "IoT architecture", "Order management"],
+ tools:["Sensor layout", "Phased roadmap", "CAPEX budget", "Cost–benefit · ROI"],
  challenge:"Biologics lose value fastest at two weak points: last-mile delivery to remote clinics and customs clearance, where a shipment can wait around 48 hours. Standard reefer containers run on preset temperature and humidity and cannot be adjusted in transit.",
  role:"Individual plan, including a self-designed one-page plan infographic, the sensor layout and the system framework.",
  approach:["Designed a four-layer IoT system: sensors (temperature, humidity, UV, GPS) → intelligent gateways (5G in cities, satellite in remote areas) → cloud dashboards → technician apps.","Gave technicians two-way control: alerts plus remote HVAC and humidity adjustment, not monitoring alone.","Limited deployment to the two riskiest flows (cross-border DC transfers and last mile to remote clinics) to keep costs proportionate."],
@@ -39,7 +41,8 @@ const projects=[
  meta:"Group of 4 · Hoang Tuan Minh with teammates · April–May 2025 · Research article (A2): 24/30 (HD)",
  summary:"Mapped procure-to-pay in four micro-businesses from owner interviews, then built supplier evaluation frameworks each firm can afford to run.",
  m:[["4","businesses interviewed (boats, glass, stationery, tiles)"],["2","evaluation models matched to each firm's capacity"]],
- chips:["Procure-to-pay","Supplier evaluation","Kraljic","SAW · BWM-TODIM"],
+ chips:["Procure-to-pay", "Supplier evaluation", "Sourcing strategy"],
+ tools:["Kraljic matrix", "SAW", "BWM-TODIM", "Owner interviews", "Excel"],
  challenge:"Four micro-businesses (electric boats, aluminium and glass, stationery, tiles and sanitary ware) ran procurement on trust and owner judgement. None measured supplier performance after delivery, so quality decline and missed savings went unnoticed.",
  role:"Process comparison (A1, April 2025): purchase order approval, receiving and documents, settlement and performance measurement, barriers to circular economy, discussion and conclusion. Research article (A2, May 2025): abstract, Kraljic product categorisation, and the tailored framework for Hung-Vinh Aluminium and Glass.",
  approach:["Mapped each firm's procure-to-pay process from interviews, including three-way matching of invoice, PO and delivery note.","Classified each firm's key items on the Kraljic matrix to set the right sourcing strategy.","Built a Supplier Post-Purchase Performance Framework: a simple weighted-score model (SAW) for the smallest firm, and Best-Worst Method with TODIM for the others, in Excel templates."],
@@ -55,7 +58,8 @@ const projects=[
  meta:"Group of 5 · Hoang Tuan Minh with teammates · 24 August 2025 · 23.1/30 (DI)",
  summary:"Planned production and materials for a new sports bag, from a transportation LP down to weekly material orders.",
  m:[["VND 531.85M","six-month plan with a stable workforce"],["1,050 units","EOQ lot size, 27-day cumulative lead time"]],
- chips:["Aggregate planning","MPS","MRP","EOQ"],
+ chips:["Aggregate planning", "Master scheduling", "Material planning"],
+ tools:["Transportation LP", "MPS", "MRP", "EOQ", "Excel"],
  challenge:"Plan production and materials for OnePack, a new multifunction sports bag forecast to sell 10,788 units in its first six months in Vietnam, with demand peaks at Christmas and Lunar New Year.",
  role:"Aggregate planning with the transportation model, EOQ lot sizing, the master production schedule (with a teammate), the assembly time chart and MRP.",
  approach:["Ran a transportation linear programme: the lowest-cost plan (VND 500.18M) swung output sharply month to month.","Tested four trial plans and chose a steady 2,100 units a month, with overtime to 2,400 in peak months and no subcontracting.","Built an MRP with a 27-day cumulative lead time, rounding orders up to supplier minimum order quantities."],
@@ -71,7 +75,8 @@ const projects=[
  meta:"Group of 4 · Hoang Tuan Minh with teammates · 3 January 2026 · 83/100 (HD)",
  summary:"Designed an 11,000 m² export warehouse that serves both e-commerce cartons and B2B pallets, with AS/RS in reserve.",
  m:[["38,000","box capacity at 98.5% storage occupancy"],["75%","projected cut in travel time"]],
- chips:["Warehouse design","Rack & flow selection","AS/RS","SketchUp"],
+ chips:["Warehouse layout", "Rack & flow selection", "Capacity planning"],
+ tools:["SketchUp", "ABC–XYZ", "AS/RS", "WMS put-away"],
  challenge:"NomFurniture, a craft-based oak furniture brand founded in 2023, needed an 11,000 m² export warehouse for its consoles and coffee tables, serving both small e-commerce orders and full B2B pallets.",
  role:"Warehouse design, flow selection, rack selection, 2D layout, 3D rendering, capacity calculation, inbound processes (pre-arrival, unloading and quality screening, sorting and put-away, storage) and part of the AI consultation.",
  approach:["Designed a U-shaped layout with separate inbound, outbound and cross-docking flows to cut cross-traffic.","Chose double-deep racking for dense, near-FIFO storage, cantilever racks for wooden panels in forward pick, and an AS/RS with e-shuttles in reserve for fewer errors and 24/7 operation.","Calculated capacity and aisle widths from equipment dimensions: 1.8 m shuttle aisles in reserve, 2.4 m forklift aisles in forward pick.","Wrote inbound procedures from advance shipping notice and driver check-in to quality screening, WMS-assigned put-away and storage."],
@@ -88,7 +93,8 @@ const projects=[
  meta:"A2 individual · Hoang Tuan Minh · 3 Sep 2026 · 83.5/100 (HD) · A3 group of 5 · 20 Sep 2026 · Dr Son Nguyen",
  summary:"Designed a 52-week sourcing simulation for an electronics manufacturer, then co-built an Excel Solver MILP for a burger chain's central kitchen.",
  m:[["5","sourcing policies compared over 12 months"],["VND 62.35M","optimal weekly kitchen plan, no emergency buys"]],
- chips:["Simulation","MILP","Excel Solver","Sensitivity analysis"],
+ chips:["Sourcing resilience", "Production optimisation", "Stress testing"],
+ tools:["Excel Solver", "MILP", "Simulation", "Sensitivity analysis"],
  challenge:"A2: TEKNCO, a 120-person electronics manufacturer reliant on one US customer and China-based suppliers, had to decide how to secure a critical component. A3: GoodTime, a Hanoi burger chain, planned central-kitchen production by habit, causing waste, stockouts and emergency orders across four stores.",
  role:"A2: the whole proposal. A3: with one teammate, all data work: cleaning six months of POS data, formulating the MILP, setting constraints and scenarios, and running Solver and sensitivity analysis.",
  approach:["A2: designed a weekly simulation comparing five policies (keep the incumbent, qualified reserve, dual sourcing, triggered reserve, alternate as primary), with a 4-week buffer tested at 2 and 6 weeks, under MOQ, lead-time, inspection and test-capacity limits.","A3: built a mixed-integer model coordinating production, inventory, replenishment and deliveries for three perishable items."],
@@ -106,7 +112,8 @@ const projects=[
  summary:"Evaluated whether Aave's pooled-liquidity lending model fixes the problems of early DeFi lending, then tested its token valuation against real usage from Q1 2023 to Q4 2025.",
  m:[["+755%","Aave total value locked, USD 6.9B to 59B (Q1 2023–Q4 2025)"],["65 → 18","NVT ratio: valuation moving from speculation to earnings"]],
  why:"Aave lends against crypto and stablecoins with no bank in the middle. That made it a clean test of whether code can replace the credit intermediary, and whether the token's value comes from that usefulness.",
- chips:["DeFi lending","Business model evaluation","TVL · NVT · MVRV","On-chain data"],
+ chips:["DeFi lending", "Business model evaluation", "On-chain valuation"],
+ tools:["TVL", "NVT", "MVRV", "TokenTerminal", "Dune", "TradingView"],
  challenge:"Early DeFi lending had three economic problems: lenders could not assess pseudonymous borrowers (information asymmetry), capital sat in separate pools (fragmented liquidity), and order-book matching was slow and expensive in gas fees. The question was whether Aave's design solves these, and whether the AAVE token's value is backed by real use of the protocol or by speculation.",
  role:"Individual report: economic problems, business model evaluation (logic, disruptive impact, viability, risks) and a financial evaluation built on three on-chain metrics.",
  approach:["Mapped each economic constraint to Aave's design response: pooled reserves for instant borrowing, overcollateralisation and liquidation thresholds instead of credit checks, a two-slope interest-rate model and a reserve factor.","Compared viability against centralised lenders and its closest peer, Compound: revenue, market share and non-performing loans.","Built quarterly datasets from TokenTerminal, TradingView and Dune and charted three metrics: TVL with market share (capital depth), NVT (market cap against protocol revenue, plus NVT per daily active user) and MVRV (price against holders' cost basis)."],
@@ -123,7 +130,8 @@ const projects=[
  summary:"Proposed a blockchain model that uses sensor-verified emissions data to unlock green finance for Vietnamese exporters facing the EU carbon border tax (CBAM).",
  m:[["< 11%","Vietnamese firms with externally verified emissions data"],["US$2.16M","projected Year-3 revenue from about 175 facilities"]],
  why:"I thought along the value chain: a blockchain project should solve a practical problem for Vietnamese businesses, not just create another token to trade. Blockchain's core idea is replacing trust in middlemen, and green finance is exactly where lenders cannot yet trust a manufacturer's own emissions data.",
- chips:["EU CBAM","Business model design","DePIN · IoT","Tokenomics"],
+ chips:["EU CBAM", "Green finance", "Business model design"],
+ tools:["DePIN · IoT", "Polygon PoS", "Token design", "Hofstede"],
  challenge:"From January 2026, EU importers pay CBAM charges on carbon-heavy goods, and exporters without verified emissions data fall back on costly default values. Fewer than 11% of Vietnamese firms have externally verified emissions records; by 2030 Vietnamese steel on EU default values may carry about €336 per tonne in carbon costs against €274 for Thai competitors. Vietnam needs about US$184 billion in private decarbonisation finance by 2040, yet green capital does not reach steel, cement and aluminium makers because banks cannot price a cleaner producer without verified data.",
  role:"Individual business proposal: problem and root-cause analysis, solution benchmarking, blockchain selection, operating model, customer segments, revenue model, token design and regional adoption analysis.",
  approach:["Benchmarked existing solutions and their gaps: carbon registries with slow, costly audits; first-generation blockchain carbon tokens that tokenised claims rather than verified emissions; multilateral green lending; carbon-accounting software without physical verification.","Designed three linked layers: IoT sensors verify factory emissions; verified reductions become Green Performance Certificates used as collateral; a liquidity pool releases capital in tranches as decarbonisation milestones are met.","Chose Polygon PoS over Ethereum and Solana for 2,000+ facilities reporting every 15 minutes, comparing throughput, gas cost, tooling and green-data precedent.","Built the revenue model (US$6,000 and US$8,000 yearly plans, 1–1.5% origination fees, yield spreads, data licensing) and the $VEGD token cycle (verification rewards, staking for access, slashing on breached milestones, a revenue-funded buyback), then assessed SDGs, taxation and cultural risk.","Applied an industry talk on tokenisation and smart-contract risk to the collateral design and its safeguards."],
@@ -142,7 +150,8 @@ projects.forEach((p,i)=>{
   <div class="meta">${esc(p.code)}</div><h3>${esc(p.title)}</h3><div class="meta" style="color:var(--muted)">${esc(p.meta)}</div>
   <p>${esc(p.summary)}</p>
   <div class="metrics">${p.m.map(x=>`<div><div class="v">${esc(x[0])}</div><div class="k">${esc(x[1])}</div></div>`).join("")}</div>
-  <div>${p.chips.map(c=>`<span class="chip">${esc(c)}</span>`).join("")}</div>
+  <div class="kw"><span class="kw-l">Focus:</span> ${p.chips.map(esc).join(" · ")}</div>
+  <div class="tools"><span class="kw-l">Methods &amp; tools</span>${p.tools.map(c=>`<span class="tool">${esc(c)}</span>`).join("")}</div>
   <button class="pill ghost more" data-i="${i}" style="margin-top:14px">View case study →</button>`;
   (i<6?grid:document.getElementById("cryptoGrid")).appendChild(el);
 });
@@ -154,6 +163,8 @@ function openProject(i){
   mBody.innerHTML=`<div class="mcover"><img src="${p.ev[0][0]}" data-full="${p.ev[0][0]}" data-cap="${esc(p.ev[0][1])}" alt="${esc(p.ev[0][1])}"></div>
   <div class="label">${p.no} / ${String(projects.length).padStart(2,"0")} · ${esc(p.code)}</div><h2 id="mTitle">${esc(p.title)}</h2><div class="meta">${esc(p.meta)}</div>
   <p class="ican-m">${esc(p.ican)}</p>
+  <div class="kw"><span class="kw-l">Focus:</span> ${p.chips.map(esc).join(" · ")}</div>
+  <div class="tools" style="margin-bottom:16px"><span class="kw-l">Methods &amp; tools</span>${p.tools.map(c=>`<span class="tool">${esc(c)}</span>`).join("")}</div>
   <div class="mstats">${p.m.map(x=>`<div><div class="v">${esc(x[0])}</div><div class="k">${esc(x[1])}</div></div>`).join("")}<div><div class="v">${p.ev.length}</div><div class="k">evidence images, click to enlarge</div></div></div>
   <div class="impact" style="margin-top:14px"><span class="label">Impact</span>${esc(p.impact)}</div>
   <h4>The challenge</h4><p>${esc(p.challenge)}</p>
@@ -206,6 +217,11 @@ const secs=[...document.querySelectorAll("main section[id]")];
 const navA=[...links.querySelectorAll("a")];
 addEventListener("scroll",()=>{let cur="";secs.forEach(s=>{if(scrollY+120>=s.offsetTop)cur=s.id});navA.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+cur))},{passive:true});
 
+// light / dark theme toggle (choice remembered on this browser)
+const themeBtn=document.getElementById("themeBtn");
+function setThemeBtn(){const light=document.documentElement.dataset.theme==="light";themeBtn.textContent=light?"☾":"☀";themeBtn.setAttribute("aria-label",light?"Switch to dark mode":"Switch to light mode");themeBtn.title=themeBtn.getAttribute("aria-label")}
+themeBtn.onclick=()=>{const light=document.documentElement.dataset.theme!=="light";if(light)document.documentElement.dataset.theme="light";else delete document.documentElement.dataset.theme;try{localStorage.setItem("theme",light?"light":"dark")}catch(e){}setThemeBtn()};
+setThemeBtn();
 // solid nav bar once the page scrolls
 const navEl=document.querySelector(".nav");const navBg=()=>navEl.classList.toggle("scrolled",scrollY>30);addEventListener("scroll",navBg,{passive:true});navBg();
 // count-up

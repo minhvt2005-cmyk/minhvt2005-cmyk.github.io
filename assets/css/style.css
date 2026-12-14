@@ -263,6 +263,40 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13.5px;border-top:1px so
 .testi p{font-family:"Inter Tight";font-weight:300;font-size:19px;line-height:1.45;margin-bottom:10px}
 .testi span{font-size:13px;color:var(--muted)}
 .testi b{color:var(--text);font-weight:500}
+
+/* ===== Keywords on project cards ===== */
+.kw{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;line-height:1.55;color:var(--orange);margin:2px 0 12px}
+.kw-l{color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:11.5px;margin-right:6px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:6px}
+.tools .kw-l{font-family:"IBM Plex Mono",ui-monospace,monospace;margin-right:4px}
+.tool{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12.5px;padding:4px 9px;border:1px solid rgba(237,158,89,.5);border-radius:6px;color:var(--text);background:rgba(237,158,89,.07)}
+.pcard .metrics .v{font-weight:500}
+.theme-btn{width:40px;padding:9px 0;text-align:center;font-size:15px}
+
+/* ===== Light theme ===== */
+html{transition:background-color .3s}
+html[data-theme="light"]{--text:#1B1931;--muted:#5E5670;--blush:#A34054;--orange:#B85E1B;--line:rgba(27,25,49,.13);--glass:rgba(255,255,255,.78);color-scheme:light}
+html[data-theme="light"] body{background:#F7F2F1;color:var(--text)}
+html[data-theme="light"] .hero,html[data-theme="light"] .nav:not(.scrolled),html[data-theme="light"] .lightbox{--text:#F6EFEF;--muted:#C9C0CC;--blush:#E9BCB9;--orange:#ED9E59;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.06);color:var(--text)}
+html[data-theme="light"] .hero .glass{box-shadow:none}
+html[data-theme="light"] .glass{box-shadow:0 6px 22px rgba(27,25,49,.07)}
+html[data-theme="light"] .nav.scrolled{background:rgba(247,242,241,.9);box-shadow:0 6px 24px rgba(27,25,49,.08)}
+html[data-theme="light"] .nav.scrolled .links,html[data-theme="light"] .nav.scrolled .sound,html[data-theme="light"] .nav.scrolled .menu-btn{background:rgba(255,255,255,.7)}
+html[data-theme="light"] .nav.scrolled .links a:hover,html[data-theme="light"] .nav.scrolled .links a.active{background:rgba(27,25,49,.07)}
+html[data-theme="light"] .pill.primary,html[data-theme="light"] .modal-close{background:#ED9E59;color:#1B1931}
+html[data-theme="light"] section.alt{background:linear-gradient(180deg,rgba(233,188,185,.32),rgba(247,242,241,0))}
+html[data-theme="light"] .result,html[data-theme="light"] .chat input,html[data-theme="light"] .chat select,html[data-theme="light"] .chat textarea{background:rgba(27,25,49,.04)}
+html[data-theme="light"] .cap-inner>.back{background:#F3E3E4}
+html[data-theme="light"] .modal-box{background:#FFFFFF}
+html[data-theme="light"] .mcover{background:#EFE7E5}
+html[data-theme="light"] .openbar{background:rgba(255,255,255,.96)}
+html[data-theme="light"] .form-err{color:#B3261E}
+html[data-theme="light"] .tool{border-color:rgba(184,94,27,.45);background:rgba(237,158,89,.10)}
+html[data-theme="light"] .about-text .lead{color:var(--text)}
+html[data-theme="light"] .diagram{background:#1B1931}
+html[data-theme="light"] .diagram figcaption{color:#C9C0CC}
+@media (max-width:860px){html[data-theme="light"] .nav.scrolled .links{background:rgba(255,255,255,.97)}}
+
 /* REVEAL */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
