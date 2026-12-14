@@ -852,7 +852,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13.5px;border-top:1px so
 </div>
 <div class="modal" id="sentModal" role="dialog" aria-modal="true" aria-labelledby="sentTitle"><div class="modal-box" style="max-width:520px;text-align:center"><h2 id="sentTitle">Request ready</h2><p class="muted">Your email app should now be open with the request addressed to me. Once you press send, I will reply within 24 hours.</p><button class="pill primary" id="sentClose" style="margin-top:14px">Done</button></div></div>
 <div class="openbar" id="openbar" hidden><span class="dot"></span>Open to graduate and internship roles · <a href="#deliver">Let's connect →</a><button id="openbarX" aria-label="Dismiss">×</button></div>
-<audio id="bgm" src="assets/audio/bg.mp3" preload="metadata" loop></audio>
+<audio id="bgm" src="assets/audio/bg.mp3" preload="auto" loop></audio>
 <!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
   <button class="pill primary" id="lbClose">Close ✕</button>
@@ -1090,10 +1090,18 @@ fm.addEventListener("submit",e=>{e.preventDefault();const d=Object.fromEntries(n
  location.href="mailto:minhvt2005@gmail.com?subject="+encodeURIComponent("Portfolio chat request: "+reason+" - "+d.name)+"&body="+encodeURIComponent(body);
  setTimeout(()=>{sm.classList.add("open");document.getElementById("sentClose").focus()},400)});
 document.getElementById("sentClose").onclick=()=>{sm.classList.remove("open");fm.reset();ow.hidden=true};
-// background music (only if assets/audio/bg.mp3 exists; never autoplays)
+// background music: try to start on load; if the browser blocks autoplay, start at the first click or key press
 const bgm=document.getElementById("bgm"),sb=document.getElementById("soundBtn");
-bgm.volume=.35;bgm.addEventListener("loadedmetadata",()=>{sb.hidden=false});
-sb.onclick=()=>{if(bgm.paused){bgm.play().then(()=>{sb.textContent="♪ Sound on";sb.setAttribute("aria-pressed","true")}).catch(()=>{})}else{bgm.pause();sb.textContent="♪ Sound off";sb.setAttribute("aria-pressed","false")}};
+bgm.volume=.35;let userMuted=false;
+function setBtn(){const on=!bgm.paused;sb.textContent=on?"♪ Sound on":"♪ Sound off";sb.setAttribute("aria-pressed",on)}
+function tryPlay(e){if(userMuted||(e&&e.target&&e.target.closest&&e.target.closest("#soundBtn")))return;bgm.play().then(()=>{setBtn();unhook()}).catch(()=>{})}
+const evs=["pointerdown","keydown","touchstart"];
+function hook(){evs.forEach(e=>addEventListener(e,tryPlay,{capture:true}))}
+function unhook(){evs.forEach(e=>removeEventListener(e,tryPlay,{capture:true}))}
+function initBgm(){if(!sb.hidden)return;sb.hidden=false;hook();tryPlay()}
+bgm.addEventListener("loadedmetadata",initBgm);if(bgm.readyState>=1)initBgm();
+bgm.addEventListener("play",setBtn);bgm.addEventListener("pause",setBtn);
+sb.onclick=e=>{e.stopPropagation();if(bgm.paused){userMuted=false;bgm.play().catch(()=>{})}else{userMuted=true;unhook();bgm.pause()}};
 </script>
 </body>
 </html>
