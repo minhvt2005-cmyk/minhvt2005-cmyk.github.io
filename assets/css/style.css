@@ -398,7 +398,11 @@ html[data-theme="light"] .cap.face::after{background:linear-gradient(135deg,rgba
 
 /* internship diagrams: full image, no crop, open in the lightbox */
 .gallery.intern{grid-template-columns:1fr 1fr}
-.gallery.intern figure:first-child{grid-column:span 2}
 .gallery.intern img{height:auto;aspect-ratio:8/5;object-fit:contain;background:#1B1931;padding:0;transition:transform .3s,border-color .3s}
 .gallery.intern img:hover{transform:translateY(-2px);border-color:rgba(237,158,89,.5)}
-@media (max-width:720px){.gallery.intern{grid-template-columns:1fr}.gallery.intern figure:first-child{grid-column:auto}}
+@media (max-width:720px){.gallery.intern{grid-template-columns:1fr}}
+.gallery.intern figure.mini{grid-column:1/-1;display:flex;align-items:center;gap:16px;padding:10px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03)}
+.gallery.intern figure.mini img{width:180px;flex:none}
+.gallery.intern figure.mini figcaption{margin:0;font-size:14px}
+.gallery.intern figure.mini figcaption b{display:block;color:var(--text);font-weight:500;margin-bottom:2px}
+@media (max-width:720px){.gallery.intern figure.mini img{width:120px}}
