@@ -146,7 +146,12 @@ const projects=[
 const grid=document.getElementById("projectGrid");
 projects.forEach((p,i)=>{
   const el=document.createElement("article");el.className="glass pcard reveal";
-  el.innerHTML=`<div class="no">${p.no}</div><div class="ican">${esc(p.ican)}</div>
+  el.innerHTML=`<button class="evf" type="button" data-i="${i}" aria-label="Open case study and ${p.ev.length} evidence files: ${esc(p.title)}">
+    <span class="evf-back"></span>
+    ${p.ev.slice(0,3).map((e,k)=>`<span class="evf-file" style="--k:${k};--n:${Math.min(p.ev.length,3)}"><img loading="lazy" src="${e[0]}" alt=""></span>`).join("")}
+    <span class="evf-flap"><span class="evf-glint"></span><span class="evf-txt"><b>Evidence</b><span class="evf-n">${p.ev.length} files</span></span><span class="evf-pips">${p.ev.map(()=>"<i></i>").join("")}</span><span class="evf-open">Open ↗</span></span>
+  </button>
+  <div class="no">${p.no}</div><div class="ican">${esc(p.ican)}</div>
   <div class="meta">${esc(p.code)}</div><h3>${esc(p.title)}</h3><div class="meta" style="color:var(--muted)">${esc(p.meta)}</div>
   <p>${esc(p.summary)}</p>
   <div class="metrics">${p.m.map(x=>`<div><div class="v">${esc(x[0])}</div><div class="k">${esc(x[1])}</div></div>`).join("")}</div>
@@ -187,7 +192,7 @@ function openProject(i){
 }
 function closeModal(){modal.classList.remove("open");document.body.style.overflow="";if(lastFocus)lastFocus.focus()}
 document.addEventListener("click",e=>{
-  const b=e.target.closest(".more");if(b){openProject(+b.dataset.i);return}
+  const b=e.target.closest(".more,.evf");if(b){openProject(+b.dataset.i);return}
   const img=e.target.closest("img[data-full]");if(img&&!img.closest(".lightbox")){openLB(img);return}
 });
 document.getElementById("mClose").onclick=closeModal;
@@ -230,7 +235,18 @@ const counts=document.querySelectorAll(".count");
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 if(!reduce){const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const el=x.target,to=+el.dataset.to,t0=performance.now(),d=1400;cio.unobserve(el);(function f(t){const p=Math.min(1,(t-t0)/d);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});counts.forEach(c=>{c.textContent="0";cio.observe(c)})}
 // flip cards
-document.querySelectorAll(".cap-wrap").forEach(w=>{const f=w.querySelector(".front"),b=w.querySelector(".back");w.querySelectorAll(".flip").forEach(btn=>btn.addEventListener("click",()=>{const on=w.classList.toggle("flipped");f.setAttribute("aria-hidden",on);b.setAttribute("aria-hidden",!on);(on?b:f).querySelector(".flip").focus()}))});
+const rmq=matchMedia("(prefers-reduced-motion: reduce)").matches,hov=matchMedia("(hover: hover)").matches;
+document.querySelectorAll(".cap-wrap").forEach(w=>{const f=w.querySelector(".front"),b=w.querySelector(".back");
+  w.addEventListener("click",e=>{if(e.target.closest("a"))return;if(getSelection&&String(getSelection()).length>2&&!e.target.closest(".flip"))return;
+    const on=w.classList.toggle("flipped");f.setAttribute("aria-hidden",on);b.setAttribute("aria-hidden",!on);
+    w.classList.remove("tilt");if(e.target.closest(".flip")&&e.detail===0)(on?b:f).querySelector(".flip").focus()});
+  if(hov&&!rmq){
+    w.addEventListener("pointermove",e=>{const r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      w.classList.add("tilt");w.style.setProperty("--ry",(x*16).toFixed(2)+"deg");w.style.setProperty("--rx",(-y*10).toFixed(2)+"deg")});
+    w.addEventListener("pointerleave",()=>{w.classList.remove("tilt");w.style.setProperty("--ry","0deg");w.style.setProperty("--rx","0deg")});
+  }});
+// one-time nudge: the capability cards half-turn in a wave when the section first appears, so it is obvious they flip
+if(!rmq){const caps=document.querySelector(".caps");if(caps){const nio=new IntersectionObserver(en=>{if(en[0].isIntersecting){nio.disconnect();caps.querySelectorAll(".cap-wrap").forEach((w,k)=>setTimeout(()=>{w.classList.add("nudge");setTimeout(()=>w.classList.remove("nudge"),1300)},900+k*140))}},{threshold:.35});nio.observe(caps)}}
 // open-to-work bar
 const ob=document.getElementById("openbar");let obOff=false;try{obOff=sessionStorage.getItem("obOff")==="1"}catch(e){}
 if(!obOff)setTimeout(()=>{ob.hidden=false},2500);

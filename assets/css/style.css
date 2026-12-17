@@ -339,3 +339,52 @@ html[data-theme="light"] .diagram figcaption{color:#C9C0CC}
 .wall figure.mat{grid-column:span 2}
 .wall figure.mat img{height:150px}
 @media (max-width:720px){.wall figure.mat{grid-column:span 3}}
+
+/* ---- flip cards: make the flip obvious ---- */
+.flip-hint{display:flex;align-items:center;gap:10px;font-size:14px!important;color:var(--blush)!important;margin-top:12px}
+.fh-ic{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid rgba(237,158,89,.5);color:var(--orange);font-size:15px;animation:fhspin 3.2s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes fhspin{0%,55%{transform:rotate(0)}85%,100%{transform:rotate(360deg)}}
+.cap-wrap{cursor:pointer}
+.cap-inner{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.cap-wrap.flipped .cap-inner{transform:rotateX(var(--rx,0deg)) rotateY(calc(180deg + var(--ry,0deg)))}
+.cap-wrap.tilt .cap-inner{transition:transform .2s ease-out}
+.cap-wrap.nudge{animation:capnudge 1.2s cubic-bezier(.3,.7,.3,1)}
+@keyframes capnudge{0%{transform:perspective(1400px) rotateY(0)}35%{transform:perspective(1400px) rotateY(-26deg)}70%{transform:perspective(1400px) rotateY(6deg)}100%{transform:perspective(1400px) rotateY(0)}}
+.cap.face{position:relative;overflow:hidden}
+.cap.face::after{content:"";position:absolute;right:0;bottom:0;width:30px;height:30px;border-top-left-radius:8px;background:linear-gradient(135deg,rgba(255,255,255,.22) 0 50%,var(--plum) 50%);box-shadow:-3px -3px 8px rgba(0,0,0,.18);transition:width .3s,height .3s}
+.cap.back::after{background:linear-gradient(135deg,rgba(255,255,255,.22) 0 50%,var(--deep) 50%)}
+.cap-wrap:hover .cap.face::after{width:46px;height:46px}
+.cap .flip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px}
+.fl-ic{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--orange);color:var(--ink);font-size:12px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cap-wrap:hover .fl-ic{transform:rotate(360deg)}
+html[data-theme="light"] .fl-ic{color:#fff}
+html[data-theme="light"] .cap.face::after{background:linear-gradient(135deg,rgba(27,25,49,.08) 0 50%,#E9BCB9 50%)}
+@media (prefers-reduced-motion:reduce){.fh-ic{animation:none}.cap-wrap.nudge{animation:none}.fl-ic{transition:none}}
+
+/* ---- evidence folders on project cards ---- */
+.evf{position:relative;display:block;width:100%;height:180px;margin:-4px 0 20px;padding:0;border:0;background:none;cursor:pointer;perspective:900px;font:inherit;color:inherit}
+.evf-back{position:absolute;left:5%;right:5%;top:22px;bottom:4px;border-radius:16px;background:linear-gradient(165deg,var(--plum),var(--deep) 60%,var(--ink));border:1px solid rgba(255,255,255,.10)}
+.evf-back::before{content:"";position:absolute;left:0;top:-15px;width:36%;height:22px;border-radius:12px 12px 0 0;background:var(--plum);border:1px solid rgba(255,255,255,.10);border-bottom:0}
+.evf-file{position:absolute;top:30px;left:calc(50% - ((var(--n) - 1)*25% + 34%)/2 + var(--k)*25%);width:34%;height:118px;border-radius:10px;overflow:hidden;background:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:0 8px 20px rgba(0,0,0,.35);
+  transform:translateY(96px) rotate(0deg);transition:transform .7s cubic-bezier(.2,.9,.25,1.15);transition-delay:calc(var(--k)*90ms)}
+.evf-file img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.pcard.in .evf-file{transform:translateY(0) rotate(calc((var(--k) - (var(--n) - 1)/2)*3deg))}
+.pcard:hover .evf-file,.evf:focus-visible .evf-file{transform:translateY(-16px) rotate(calc((var(--k) - (var(--n) - 1)/2)*7deg)) scale(1.04);transition-delay:calc(var(--k)*45ms)}
+.evf-flap{position:absolute;left:3%;right:3%;bottom:0;height:52%;border-radius:16px;overflow:hidden;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:14px 18px;
+  background:linear-gradient(180deg,rgba(163,64,84,.42),rgba(68,23,78,.62));backdrop-filter:blur(9px) saturate(1.3);-webkit-backdrop-filter:blur(9px) saturate(1.3);
+  border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 24px rgba(0,0,0,.25);transform-origin:50% 100%;transition:transform .5s cubic-bezier(.2,.8,.2,1);color:#F6EFEF;text-align:left}
+.pcard:hover .evf-flap,.evf:focus-visible .evf-flap{transform:rotateX(-16deg)}
+.evf-txt{display:flex;flex-direction:column;line-height:1.2}
+.evf-txt b{font-family:"Inter Tight";font-weight:500;font-size:18px}
+.evf-n{font-size:12px;letter-spacing:.08em;color:#E9BCB9;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.evf-pips{display:flex;gap:5px;margin-left:auto;margin-bottom:4px}
+.evf-pips i{width:7px;height:7px;border-radius:2px;background:#ED9E59;opacity:.35;transition:opacity .3s}
+.pcard.in .evf-pips i{opacity:1}
+.evf-open{font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:#ED9E59;color:#1B1931;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.pcard:hover .evf-open,.evf:focus-visible .evf-open{opacity:1;transform:none}
+.evf-glint{position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);pointer-events:none}
+.pcard:hover .evf-glint{transition:transform .9s ease;transform:translateX(120%)}
+.evf:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:16px}
+@media (hover:none){.pcard.in .evf-file{transform:translateY(-6px) rotate(calc((var(--k) - (var(--n) - 1)/2)*5deg))}.evf-open{opacity:1;transform:none}}
+@media (max-width:720px){.evf{height:160px}.evf-file{height:104px}}
+@media (prefers-reduced-motion:reduce){.evf-file,.evf-flap,.evf-open,.evf-glint{transition:none!important}.evf-file{transform:none!important}}
