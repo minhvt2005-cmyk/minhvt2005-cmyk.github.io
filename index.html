@@ -145,10 +145,14 @@
 <section id="build">
   <div class="wrap">
     <div class="sec-head reveal"><div class="label">03 / Build</div><h2>Projects &amp; Coursework</h2>
-      <p>Six projects, presented in the order I tackled them. Rather than six isolated assignments, they form a single progression: how cargo moves and what it costs, the technology that tracks it, the documents and finances behind it, and finally planning and optimising under hard constraints. Each case highlights my direct contribution.</p></div>
-    <div class="grid2" id="projectGrid"></div>
-    <div class="sec-head reveal" style="margin:70px 0 30px"><div class="label">Also explored · Digital finance</div><h3 style="font-size:28px;font-weight:400;margin-top:8px">Two individual projects outside my major</h3><p>Cryptofinance taught me to judge a business model by its data, and gave me a way to connect trade compliance with finance.</p></div>
-    <div class="grid2" id="cryptoGrid"></div>
+      <p>Five core projects, in the order I tackled them. Together they form one progression: how cargo moves and what it costs, the technology that tracks it, the documents and money behind it, planning capacity, and finally optimising under hard constraints. Each case highlights my direct contribution.</p></div>
+    <div class="warp" data-warp="light" aria-label="Core projects carousel">
+      <div class="warp-bar"><span class="warp-count" aria-live="polite">01 / 05</span><span class="warp-hint">Scroll sideways or use the arrows</span><span class="warp-btns"><button class="warp-nav" data-dir="-1" type="button" aria-label="Previous project">←</button><button class="warp-nav" data-dir="1" type="button" aria-label="Next project">→</button></span></div>
+      <div class="warp-track" id="projectGrid" tabindex="0"></div>
+      <div class="warp-prog"><i></i></div>
+    </div>
+    <div class="sec-head reveal" style="margin:64px 0 24px"><div class="label">Also explored</div><h3 style="font-size:28px;font-weight:400;margin-top:8px">Three shorter projects</h3><p>A warehouse design, and two digital-finance projects outside my major that taught me to judge a business model by its data.</p></div>
+    <div class="mini-grid" id="miniGrid"></div>
   </div>
 </section>
 
@@ -163,12 +167,13 @@
           <div class="when">Jun 2026 – Sep 2026 · 15 weeks</div>
           <h3>Operations Intern, General Planning</h3>
           <div class="org">Tan Cang–Cai Mep International Terminal (TCIT) · Cai Mep–Thi Vai port cluster</div>
+          <div class="xstats"><div class="xs"><div class="xv"><span class="count" data-to="15">15</span></div><div class="xk">weeks in General Planning</div></div><div class="xs"><div class="xv"><span class="count" data-to="4">4</span></div><div class="xk">operations areas rotated</div></div><div class="xs"><div class="xv">Final month</div><div class="xk">trusted with billing counts and restow plans</div></div></div>
           <div class="impact"><span class="label">Impact</span>Rotated through the terminal's planning and operations teams, and in my final month was trusted to compile move counts for billing and prepare restow plans for unsafe container stacks.</div>
           <ul class="clean">
-            <li>Compiled weekly move counts for billing: extracted equipment logs from quay cranes, RTGs and prime movers and split each vessel call into load, discharge, empty, laden, restow and hatch-cover moves.</li>
-            <li>Counted dumb-stow containers separately, giving the commercial team a fact base for rate discussions with shipping lines.</li>
-            <li>Monitored yard stacks for overstacking, identified chimney stacks and prepared restow plans within the same block to reduce wind-related safety risks.</li>
-            <li>Used the terminal operating system (TOS, TopX) for routine planning tasks, including work queues and container attributes that drive quay crane execution.</li>
+            <li><b>Compiled weekly move counts for billing</b>: extracted equipment logs from quay cranes, RTGs and prime movers and split each vessel call into load, discharge, empty, laden, restow and hatch-cover moves.</li>
+            <li><b>Counted dumb-stow containers separately</b>, giving the commercial team a fact base for rate discussions with shipping lines.</li>
+            <li><b>Monitored yard stacks for overstacking</b>, identified chimney stacks and prepared restow plans within the same block to reduce wind-related safety risks.</li>
+            <li><b>Used the terminal operating system (TOS, TopX)</b> for routine planning tasks, including work queues and container attributes that drive quay crane execution.</li>
           </ul>
           <details>
             <summary>What the yard taught me</summary>
@@ -193,11 +198,21 @@
               <li>SQL and Python for operational data, because real plans carry far more variables than classroom models.</li>
             </ul>
           </details>
+          <div class="ist" data-ist>
+            <div class="ist-track"><div class="ist-head label">What I actually learned · keep scrolling</div><div class="ist-rail"><i></i></div><ol class="ist-list">
+              <li class="ist-step on"><span class="ist-num">1</span><h4>Where every box goes</h4><p>I learned to read the line's stowage instruction and the agent's load and discharge lists, then place boxes so the heaviest sit low and the next port's cargo sits on top.</p><ul><li>Heavy below, light and empty on top</li><li>DG, reefer and out-of-gauge boxes in their own slots</li></ul></li>
+              <li class="ist-step"><span class="ist-num">2</span><h4>How boxes move across the terminal</h4><p>Export boxes leave their line's block for the quay buffer and the crane; imports go to the slot the yard filter picks; transshipment boxes leave by barge for their final port.</p><ul><li>Yard filters decide where each discharged box lands</li><li>Consolidation list and customs transfer for barge cargo</li></ul></li>
+              <li class="ist-step"><span class="ist-num">3</span><h4>From a plan to a driver's screen</h4><p>A plan only moves boxes once it becomes a work sequence and a queue for each crane, and every job reaches the drivers as a work instruction.</p><ul><li>Segregation check before any DG box is planned</li><li>Finished moves update the queue in real time</li></ul></li>
+              <li class="ist-step"><span class="ist-num">4</span><h4>Turning moves into invoices</h4><p>In my final month I compiled the move counts for vessel calls: six move types, dumb-stow flagged, ready for the labour provider and the shipping line.</p><ul><li>One miscounted move is a wrong invoice line</li><li>Dumb-stow data supports rate discussions</li></ul></li>
+            </ol></div>
+            <div class="ist-media"><div class="ist-frame">
+              <img src="assets/diagrams/intern-01-stowage-logic.svg" data-full="assets/diagrams/intern-01-stowage-logic.svg" data-cap="Stowage logic · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Stowage logic diagram" class="on">
+              <img src="assets/diagrams/intern-02-terminal-flow.svg" data-full="assets/diagrams/intern-02-terminal-flow.svg" data-cap="Moves across the terminal · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Moves across the terminal diagram">
+              <img src="assets/diagrams/intern-03-plan-to-handheld.svg" data-full="assets/diagrams/intern-03-plan-to-handheld.svg" data-cap="From plan to handheld · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="From plan to handheld diagram">
+              <img src="assets/diagrams/intern-04-billing-moves.svg" data-full="assets/diagrams/intern-04-billing-moves.svg" data-cap="Move counts for billing · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Move counts for billing diagram">
+              <span class="ist-count">01 / 04</span></div></div>
+          </div>
           <div class="gallery intern">
-            <figure><img loading="lazy" src="assets/diagrams/intern-01-stowage-logic.svg" data-full="assets/diagrams/intern-01-stowage-logic.svg" data-cap="Stowage logic: heavy boxes below, next port on top, following the stowage instruction and the load and discharge lists · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Bay cross-section coloured by port of discharge and labelled by weight class"><figcaption>Stowage logic · diagram · 2026</figcaption></figure>
-            <figure><img loading="lazy" src="assets/diagrams/intern-02-terminal-flow.svg" data-full="assets/diagrams/intern-02-terminal-flow.svg" data-cap="Moves across the terminal: load from the export block, discharge via the yard filter, and transshipment by barge to the final port after the consolidation list and customs transfer · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Terminal map with load, discharge and barge transshipment flows"><figcaption>Moves across the terminal · diagram · 2026</figcaption></figure>
-            <figure><img loading="lazy" src="assets/diagrams/intern-03-plan-to-handheld.svg" data-full="assets/diagrams/intern-03-plan-to-handheld.svg" data-cap="From plan to handheld: DG segregation check, then stowage plan, work sequence, work queue and work instructions sent to drivers' handhelds · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Four-step process from stowage plan to work instruction on a handheld"><figcaption>From plan to handheld · diagram · 2026</figcaption></figure>
-            <figure><img loading="lazy" src="assets/diagrams/intern-04-billing-moves.svg" data-full="assets/diagrams/intern-04-billing-moves.svg" data-cap="Move counts for billing: equipment logs classified into six move types, dumb-stow flagged, then settled with the labour provider and the shipping line · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Flow from equipment logs to move types and two invoices"><figcaption>Move counts for billing · diagram · 2026</figcaption></figure>
             <figure class="mini"><img loading="lazy" src="assets/diagrams/intern-05-trim-list.svg" data-full="assets/diagrams/intern-05-trim-list.svg" data-cap="Trim and list: a slight trim by the stern keeps the propeller and rudder under water, and ballast evens the load on both sides · own diagram based on my internship and the port operations workshop (2025) · illustrative, no company data · 2026" alt="Container ship trimmed by the stern, with ballast tanks"><figcaption><b>Also checked on every plan: trim and list</b>Weight spread and ballast keep the ship level and the propeller deep.</figcaption></figure>
           </div>
         </div>
@@ -208,11 +223,12 @@
           <div class="when">Jan 2025 – present</div>
           <h3>Freelance 3D Warehouse Visualiser</h3>
           <div class="org">Self-employed · Budget-conscious student project teams in Ho Chi Minh City</div>
+          <div class="xstats"><div class="xs"><div class="xv"><span class="count" data-to="10">10</span>+</div><div class="xk">warehouse projects</div></div><div class="xs"><div class="xv">2D + 3D</div><div class="xk">layouts and SketchUp renders</div></div><div class="xs"><div class="xv">Referrals</div><div class="xk">where most clients now come from</div></div></div>
           <div class="impact"><span class="label">Impact</span>Designed 2D layouts and 3D SketchUp renders for 10+ warehouse projects, growing almost entirely through client referrals.</div>
           <ul class="clean">
-            <li>Delivered end-to-end designs from initial brief to final render, covering racking, dock positioning, U-flow zoning, and separate goods and staff flows.</li>
-            <li>Sized material handling equipment based on each client's throughput targets, floor area, and rack configurations.</li>
-            <li>Explored automated storage systems (AS/RS) for several briefs, modelling two-way and four-way shuttles alongside dynamic storage logic capable of shifting between FIFO and LIFO.</li>
+            <li><b>Delivered end-to-end designs from initial brief to final render</b>, covering racking, dock positioning, U-flow zoning, and separate goods and staff flows.</li>
+            <li><b>Sized material handling equipment</b> based on each client's throughput targets, floor area, and rack configurations.</li>
+            <li><b>Explored automated storage systems (AS/RS)</b> for several briefs, modelling two-way and four-way shuttles alongside dynamic storage logic capable of shifting between FIFO and LIFO.</li>
           </ul>
           <details>
             <summary>How it started and what it taught me</summary>
@@ -237,41 +253,44 @@
           <div class="when">Nov 2023 – Jan 2026</div>
           <h3>ENACTUS RMIT Vietnam · Project Leader, Share to Care 2025</h3>
           <div class="org">Member → Workshop Coordinator → Project Leader · Team of 50 (35 core members, 15 volunteers)</div>
-          <div class="impact"><span class="label">Impact</span>Raised VND 60 million and engaged over 1,000 RMIT students to fund two mobile shelters for an open-air kiln area and provide direct financial support to roughly 10 Chăm pottery households in Bình Đức village.</div>
-          <ul class="clean">
-            <li>Directed The Gọ Heritage from initial concept and budgeting to merchandise production, an on-campus pottery workshop, fundraising booths, and a charity field trip (Nov 2025 – Jan 2026).</li>
-            <li>Sold over 1,000 merchandise items, including 300+ handcrafted pieces made by local village artisans.</li>
-            <li>Named Best Project Leader of the Year (2025), following earlier recognition as Best Member of the Semester (1/2024) and Workshop Scale 2 Coordinator (2/2024) after starting in the Finance &amp; Logistics team.</li>
+          <div class="xstats"><div class="xs"><div class="xv">VND <span class="count" data-to="60">60</span>M</div><div class="xk">raised in Share to Care 2025</div></div><div class="xs"><div class="xv"><span class="count" data-to="50">50</span></div><div class="xk">people led as Project Leader</div></div><div class="xs"><div class="xv">1,000+</div><div class="xk">students reached on campus</div></div></div>
+          <div class="warp" data-warp="strong" aria-label="Club experience carousel">
+            <div class="warp-bar"><span class="warp-count" aria-live="polite">01 / 04</span><span class="warp-hint">Two campaigns, one path, one team</span><span class="warp-btns"><button class="warp-nav" data-dir="-1" type="button" aria-label="Previous card">←</button><button class="warp-nav" data-dir="1" type="button" aria-label="Next card">→</button></span></div>
+            <div class="warp-track" tabindex="0">
+              <div class="warp-card"><div class="ccard"><div class="when">Nov 2025 – Jan 2026</div><h4 class="subh">Share to Care 2025 · "The Gọ Heritage" · Project Leader</h4>
+            <div class="impact"><span class="label">Impact</span>Raised VND 60 million and engaged over 1,000 RMIT students to fund two mobile shelters for an open-air kiln area and provide direct financial support to roughly 10 Chăm pottery households in Bình Đức village.</div>
+            <ul class="clean">
+            <li><b>Directed The Gọ Heritage</b> from initial concept and budgeting to merchandise production, an on-campus pottery workshop, fundraising booths, and a charity field trip (Nov 2025 – Jan 2026).</li>
+            <li><b>Sold over 1,000 merchandise items</b>, including 300+ handcrafted pieces made by local village artisans.</li>
           </ul>
-          <details>
+            <details>
             <summary>The hardest decision, and what I would change</summary>
             <p>Previous seasons supported children, with a ready network of donors, partners and design assets. Choosing cultural heritage meant starting almost from zero: I had to convince the core team and partner clubs that a less familiar cause could succeed, revised the proposal and budget several times with our supervisor, and retrained the team on the new direction.</p>
             <p>We first focused on cheap, low-margin merchandise. Students loved the handmade pottery instead, and many came back after we had stopped restocking. Next time I would test the product mix early and keep a restock buffer for best sellers, the same logic as safety stock.</p>
             <p>Leading 50 people taught me to plan work in parallel across departments, to start from the impact we wanted and measure it afterwards, and to balance cautious Finance &amp; Logistics members with bold Marketing members instead of taking sides.</p>
           </details>
-          <div class="quote">
+            <div class="quote">
             <p>"Thanks to this support, the village's production process has improved markedly in productivity, with less damage from natural disasters and better quality and quantity of output."</p>
             <span>— Bình Đức pottery village, thank-you letter to ENACTUS (translated from Vietnamese) · 21 January 2026</span>
           </div>
-          <div class="gallery g4">
+            <div class="gallery g4">
             <figure><img loading="lazy" src="assets/photos/s2c-host.jpg" data-full="assets/photos/s2c-host.jpg" data-group="s25" data-cap="Hosting the Share to Care 2025 charity trip · ENACTUS RMIT Vietnam · January 2026" alt="Hosting the charity trip · 2026"><figcaption>Hosting the charity trip · 2026</figcaption></figure>
             <figure><img loading="lazy" src="assets/photos/s2c-kyniem.jpg" data-full="assets/photos/s2c-kyniem.jpg" data-group="s25" data-cap="Group photo with Binh Duc pottery village after the handover · Share to Care media team · January 2026" alt="Group photo with Binh Duc pottery village"><figcaption>With Binh Duc village · 2026</figcaption></figure>
             <figure><img loading="lazy" src="assets/photos/s2c-village.jpg" data-full="assets/photos/s2c-village.jpg" data-group="s25" data-cap="Handing over support at Binh Duc village · Share to Care media team · January 2026" alt="Handover at Binh Duc · 2026"><figcaption>Handover at Binh Duc · 2026</figcaption></figure>
-            <figure><img loading="lazy" src="assets/photos/club-award.jpg" data-full="assets/photos/club-award.jpg" data-cap="Receiving Best Project Leader of the Year 2025 for Share to Care · ENACTUS RMIT Vietnam · 2026" alt="Receiving the Best Project Leader award on stage"><figcaption>Best Project Leader award · 2026</figcaption></figure>
             <figure><img loading="lazy" src="assets/photos/s2c-booth-team.jpg" data-full="assets/photos/s2c-booth-team.jpg" data-group="s25" data-cap="Running the fundraising booth with the team · Share to Care media team · 2025" alt="At the fundraising booth · 2025"><figcaption>At the fundraising booth · 2025</figcaption></figure>
             <figure><img loading="lazy" src="assets/photos/s2c-merch.jpg" data-full="assets/photos/s2c-merch.jpg" data-group="s25" data-cap="Handmade Cham pottery and merchandise on sale at the fundraising booth · Share to Care media team · 2025" alt="Handmade pottery and merchandise at the booth"><figcaption>Booth merchandise · 2025</figcaption></figure>
             <figure><img loading="lazy" src="assets/photos/s2c-potter.jpg" data-full="assets/photos/s2c-potter.jpg" data-cap="Campaign visual: a Binh Duc artisan shaping a pot by hand · Share to Care media team · 2025" alt="Hands of a Cham potter shaping a clay pot"><figcaption>Campaign visual · Binh Duc craft · 2025</figcaption></figure>
             <figure><img loading="lazy" src="assets/photos/s2c-tower.jpg" data-full="assets/photos/s2c-tower.jpg" data-group="s25" data-cap="Cham ceramic tower sold at the booth · Share to Care media team · 2025" alt="Cham ceramic tower · 2025"><figcaption>Cham ceramic tower · 2025</figcaption></figure>
-          </div>
-          <div class="sub">
+          </div></div></div>
+              <div class="warp-card"><div class="ccard">
             <div class="when">Semesters 2–3 / 2024</div>
             <h4 class="subh">Share to Care 2024 · "Ride the Waves" · Member, Finance &amp; Logistics</h4>
             <div class="impact"><span class="label">Impact</span>Helped raise VND 60.1 million from VND 78 million in revenue for Lộc Thịnh School in Tà Thiết, Bình Phước, where 150–160 mostly Khmer children study without basic supplies, a perimeter fence, a concrete playground, or a well.</div>
             <ul class="clean">
-              <li>Scouted suppliers and compared vendors to secure the best pricing for each merchandise item, including harder-to-source pieces like PU leather wallets.</li>
-              <li>Worked the campus booth as salesperson and cashier—pitching the campaign's water-puppet retelling of the Saint Gióng folktale, selling merchandise sets, handling payments, and reconciling daily stock counts.</li>
-              <li>Assisted with on-campus booth construction and setup, including backdrops, a check-in corner, and decorations.</li>
-              <li>Hosted games for the children during the charity trip to the school.</li>
+              <li><b>Scouted suppliers and compared vendors</b> to secure the best pricing for each merchandise item, including harder-to-source pieces like PU leather wallets.</li>
+              <li><b>Worked the campus booth as salesperson and cashier</b>—pitching the campaign's water-puppet retelling of the Saint Gióng folktale, selling merchandise sets, handling payments, and reconciling daily stock counts.</li>
+              <li><b>Assisted with on-campus booth construction and setup</b>, including backdrops, a check-in corner, and decorations.</li>
+              <li><b>Hosted games for the children</b> during the charity trip to the school.</li>
             </ul>
             <details>
               <summary>What the funds delivered, and what I carried into 2025</summary>
@@ -286,14 +305,25 @@
               <figure><img loading="lazy" src="assets/photos/s2c24-merch.jpg" data-full="assets/photos/s2c24-merch.jpg" data-group="s24" data-cap="Share to Care 2024 merchandise display · 2024" alt="Booth merchandise · 2024"><figcaption>Booth merchandise · 2024</figcaption></figure>
               <figure class="mat"><img loading="lazy" src="assets/photos/s2c24-cert.jpg" data-full="assets/photos/s2c24-cert.jpg" data-group="s24" data-cap="Certificate of Recognition — Member of Share To Care · ENACTUS RMIT Vietnam · Semesters 2–3/2024" alt="Member certificate · 2024"><figcaption>Member certificate · 2024</figcaption></figure>
             </div>
-          </div>
-          <div class="sub">
+          </div></div>
+              <div class="warp-card"><div class="ccard"><div class="when">Nov 2023 – 2025</div><h4 class="subh">From member to Project Leader</h4>
+            <ol class="ladder">
+              <li><b>Member, Finance &amp; Logistics</b><span>Supplier scouting, budgets, stock counts · from Nov 2023</span></li>
+              <li><b>Best Member of the Semester</b><span>Semester 1 / 2024</span></li>
+              <li><b>Workshop Scale 2 Coordinator</b><span>Semester 2 / 2024</span></li>
+              <li class="top"><b>Best Project Leader of the Year</b><span>2025 · for Share to Care</span></li>
+            </ol>
+            <div class="gallery"><figure class="award-fig"><img loading="lazy" src="assets/photos/club-award.jpg" data-full="assets/photos/club-award.jpg" data-cap="Receiving Best Project Leader of the Year 2025 for Share to Care · ENACTUS RMIT Vietnam · 2026" alt="Receiving the Best Project Leader award on stage"><figcaption>Best Project Leader award · 2026</figcaption></figure></div></div></div>
+              <div class="warp-card"><div class="ccard">
             <div class="when">Club life</div>
             <h4 class="subh">Team building</h4>
             <p style="font-size:15.5px">In Semester B 2024, I joined the core organising committee to plan and run the club's annual team-building trip.</p>
             <div class="gallery g4">
               <figure><img loading="lazy" src="assets/photos/teambuilding-2024.jpg" data-full="assets/photos/teambuilding-2024.jpg" data-group="club" data-cap="Core team for the club's team-building trip · ENACTUS RMIT Vietnam · Semester B 2024" alt="Team-building core team · 2024"><figcaption>Team-building core team · 2024</figcaption></figure>
             </div>
+          </div></div>
+            </div>
+            <div class="warp-prog"><i></i></div>
           </div>
         </div>
       </article>

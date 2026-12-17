@@ -70,25 +70,7 @@ const projects=[
  caps:[["Expert","Linked aggregate planning, MPS, BOM and MRP into one schedule."],["Adaptive","Turned critical feedback into a new habit of testing inputs."]],
  skills:["Aggregate planning","Master scheduling","Material requirements planning"],
  ev:[["assets/evidence/onepack-aggregate.jpg","Aggregate plan comparison and chosen plan (my section) · Team 5 · 2025"],["assets/evidence/onepack-mrp.jpg","Material requirements planning tables (my section) · Team 5 · 2025"]]},
-{no:"05",ican:"I can plan space and flow.",
- code:"OMGT2196 Warehouse & Distribution Channels",title:"Warehouse design: NomFurniture export warehouse",
- meta:"Group of 4 · Hoang Tuan Minh with teammates · 3 January 2026 · 83/100 (HD)",
- summary:"Designed an 11,000 m² export warehouse that serves both e-commerce cartons and B2B pallets, with AS/RS in reserve.",
- m:[["38,000","box capacity at 98.5% storage occupancy"],["75%","projected cut in travel time"]],
- chips:["Warehouse layout", "Rack & flow selection", "Capacity planning"],
- tools:["SketchUp", "ABC–XYZ", "AS/RS", "WMS put-away"],
- challenge:"NomFurniture, a craft-based oak furniture brand founded in 2023, needed an 11,000 m² export warehouse for its consoles and coffee tables, serving both small e-commerce orders and full B2B pallets.",
- role:"Warehouse design, flow selection, rack selection, 2D layout, 3D rendering, capacity calculation, inbound processes (pre-arrival, unloading and quality screening, sorting and put-away, storage) and part of the AI consultation.",
- approach:["Designed a U-shaped layout with separate inbound, outbound and cross-docking flows to cut cross-traffic.","Chose double-deep racking for dense, near-FIFO storage, cantilever racks for wooden panels in forward pick, and an AS/RS with e-shuttles in reserve for fewer errors and 24/7 operation.","Calculated capacity and aisle widths from equipment dimensions: 1.8 m shuttle aisles in reserve, 2.4 m forklift aisles in forward pick.","Wrote inbound procedures from advance shipping notice and driver check-in to quality screening, WMS-assigned put-away and storage."],
- findings:["The 5,850 m² building delivers a 38,000-box capacity at 98.5% storage occupancy.","The team projected a 75% reduction in travel time and 25% lower energy use and error rates, for VND 126.6 billion in capital expenditure over a 48-week implementation."],
- rec:"Use electric reach trucks in reserve aisles, enforce ABC–XYZ zoning to isolate slow movers, restrict forward-pick eligibility, and rely fully on the WMS for FIFO and slotting.",
- impact:"Gave the client a layout it could walk through in 3D, with every rack, aisle and flow sized to the stated volume.",
- hard:"The warehouse had two personalities: small e-commerce cartons and full B2B pallets. Fitting both flows into one floor plan, while keeping walking distance short and forklifts turning as little as possible, taught me that layout is a trade-off between density, speed and safety. We added an AS/RS in reserve once we saw it could deliver density and fast, flexible retrieval at the same time.", next: "Add the details my lecturer flagged, such as equipment turning radius, fire protection class and humidity control, to every warehouse layout I draw.",
- fb:{"q": "Your slides demonstrate a professional and systematic approach to warehouse planning. … Defining a 600 mm clearance based on SKU size plus padding demonstrates an understanding of the cube concept in warehousing.", "by": "Dr Nichapa Phraknoi · feedback to the team, Warehouse & Distribution Channels · 2026"},
- caps:[["Expert","Applied rack selection, slotting (ABC–XYZ, golden zone) and inventory logic to a real brand."],["Digitally Adept","Built the 2D and 3D layout in SketchUp and designed AS/RS and WMS-driven put-away."]],
- skills:["Warehouse layout design","Rack and automation selection","Capacity planning"],
- ev:[["assets/evidence/nom-3d.jpg","3D rendering of the NomFurniture warehouse · own work · Hoang Tuan Minh · 2026"],["assets/evidence/nom-2d-layout.jpg","Warehouse 2D layout and area table · own work · Hoang Tuan Minh · 2026"],["assets/evidence/nom-asrs.jpg","AS/RS dimensions and storage/retrieval paths · own work · Hoang Tuan Minh · 2026"]]},
-{no:"06",ican:"I can optimise under hard constraints.",
+{no:"05",ican:"I can optimise under hard constraints.",
  code:"OMGT2277 Supply Chain Analytics",title:"Sourcing simulation (individual) and production optimisation (team)",
  meta:"A2 individual · Hoang Tuan Minh · 3 Sep 2026 · 83.5/100 (HD) · A3 group of 5 · 20 Sep 2026 · Dr Son Nguyen",
  summary:"Designed a 52-week sourcing simulation for an electronics manufacturer, then co-built an Excel Solver MILP for a burger chain's central kitchen.",
@@ -106,6 +88,24 @@ const projects=[
  caps:[["Critically Engaged","Tested plans against stress scenarios instead of trusting one optimum."],["Digitally Adept","Built and debugged a large Solver model."]],
  skills:["MILP formulation","Simulation design","Sensitivity and scenario analysis"],
  ev:[["assets/evidence/sca-problem.jpg","TEKNCO sourcing decision problem · own figure · Hoang Tuan Minh · 2026"],["assets/evidence/sca-workflow.jpg","Analytical workflow for the sourcing policy comparison · own figure · Hoang Tuan Minh · 2026"],["assets/evidence/sca-milp.jpg","MILP daily schedule and cost objective (my modelling) · Group 04 · 2026"],["assets/evidence/sca-sensitivity.jpg","Weekly cost under demand uplift (my modelling) · Group 04 · 2026"],["assets/photos/sca-presentation.jpg","Presentation day with my team, Supply Chain Analytics · RMIT University Vietnam · 2026"]]},
+{no:"06",ican:"I can plan space and flow.",
+ code:"OMGT2196 Warehouse & Distribution Channels",title:"Warehouse design: NomFurniture export warehouse",
+ meta:"Group of 4 · Hoang Tuan Minh with teammates · 3 January 2026 · 83/100 (HD)",
+ summary:"Designed an 11,000 m² export warehouse that serves both e-commerce cartons and B2B pallets, with AS/RS in reserve.",
+ m:[["38,000","box capacity at 98.5% storage occupancy"],["75%","projected cut in travel time"]],
+ chips:["Warehouse layout", "Rack & flow selection", "Capacity planning"],
+ tools:["SketchUp", "ABC–XYZ", "AS/RS", "WMS put-away"],
+ challenge:"NomFurniture, a craft-based oak furniture brand founded in 2023, needed an 11,000 m² export warehouse for its consoles and coffee tables, serving both small e-commerce orders and full B2B pallets.",
+ role:"Warehouse design, flow selection, rack selection, 2D layout, 3D rendering, capacity calculation, inbound processes (pre-arrival, unloading and quality screening, sorting and put-away, storage) and part of the AI consultation.",
+ approach:["Designed a U-shaped layout with separate inbound, outbound and cross-docking flows to cut cross-traffic.","Chose double-deep racking for dense, near-FIFO storage, cantilever racks for wooden panels in forward pick, and an AS/RS with e-shuttles in reserve for fewer errors and 24/7 operation.","Calculated capacity and aisle widths from equipment dimensions: 1.8 m shuttle aisles in reserve, 2.4 m forklift aisles in forward pick.","Wrote inbound procedures from advance shipping notice and driver check-in to quality screening, WMS-assigned put-away and storage."],
+ findings:["The 5,850 m² building delivers a 38,000-box capacity at 98.5% storage occupancy.","The team projected a 75% reduction in travel time and 25% lower energy use and error rates, for VND 126.6 billion in capital expenditure over a 48-week implementation."],
+ rec:"Use electric reach trucks in reserve aisles, enforce ABC–XYZ zoning to isolate slow movers, restrict forward-pick eligibility, and rely fully on the WMS for FIFO and slotting.",
+ impact:"Gave the client a layout it could walk through in 3D, with every rack, aisle and flow sized to the stated volume.",
+ hard:"The warehouse had two personalities: small e-commerce cartons and full B2B pallets. Fitting both flows into one floor plan, while keeping walking distance short and forklifts turning as little as possible, taught me that layout is a trade-off between density, speed and safety. We added an AS/RS in reserve once we saw it could deliver density and fast, flexible retrieval at the same time.", next: "Add the details my lecturer flagged, such as equipment turning radius, fire protection class and humidity control, to every warehouse layout I draw.",
+ fb:{"q": "Your slides demonstrate a professional and systematic approach to warehouse planning. … Defining a 600 mm clearance based on SKU size plus padding demonstrates an understanding of the cube concept in warehousing.", "by": "Dr Nichapa Phraknoi · feedback to the team, Warehouse & Distribution Channels · 2026"},
+ caps:[["Expert","Applied rack selection, slotting (ABC–XYZ, golden zone) and inventory logic to a real brand."],["Digitally Adept","Built the 2D and 3D layout in SketchUp and designed AS/RS and WMS-driven put-away."]],
+ skills:["Warehouse layout design","Rack and automation selection","Capacity planning"],
+ ev:[["assets/evidence/nom-3d.jpg","3D rendering of the NomFurniture warehouse · own work · Hoang Tuan Minh · 2026"],["assets/evidence/nom-2d-layout.jpg","Warehouse 2D layout and area table · own work · Hoang Tuan Minh · 2026"],["assets/evidence/nom-asrs.jpg","AS/RS dimensions and storage/retrieval paths · own work · Hoang Tuan Minh · 2026"]]},
 {no:"07",ican:"I can test a business model against its own data.",
  code:"BAFI3250 Cryptofinance & Cryptocurrency",title:"Aave: DeFi lending business model and on-chain valuation",
  meta:"Individual · Hoang Tuan Minh · 23 April 2026 · 78/100 (DI) · Dr Huy Ho",
@@ -143,21 +143,31 @@ const projects=[
  skills:["Business model design","Token economics","Trade regulation (CBAM, ETS)"],
  ev:[["assets/evidence/vg-model.jpg","VerdeGrid three-layer business model · own design · Hoang Tuan Minh · 2026"],["assets/evidence/vg-positioning.jpg","Market positioning against existing solutions · own design · Hoang Tuan Minh · 2026"],["assets/evidence/vg-ecosystem.jpg","Customer ecosystem and CBAM expansion path · own design · Hoang Tuan Minh · 2026"],["assets/evidence/vg-plans.jpg","Subscription plans · own design · Hoang Tuan Minh · 2026"],["assets/evidence/vg-revenue.jpg","Value creation and revenue flows · own design · Hoang Tuan Minh · 2026"],["assets/evidence/vg-token.jpg","$VEGD token economic cycle · own design · Hoang Tuan Minh · 2026"]]}
 ];const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
-const grid=document.getElementById("projectGrid");
+const grid=document.getElementById("projectGrid"),miniGrid=document.getElementById("miniGrid");
+function folder(p,i,small){return `<button class="evf${small?" evf-sm":""}" type="button" data-i="${i}" aria-label="View case study and ${p.ev.length} evidence files: ${esc(p.title)}">
+    <span class="evf-back"></span>
+    ${p.ev.slice(0,3).map((e,k)=>`<span class="evf-file" style="--k:${k};--n:${Math.min(p.ev.length,3)}"><img loading="lazy" src="${e[0]}" alt=""></span>`).join("")}
+    <span class="evf-flap"><span class="evf-glint"></span><span class="evf-txt"><b>View case study →</b><span class="evf-n">${p.ev.length} evidence files inside</span></span><span class="evf-pips">${p.ev.map(()=>"<i></i>").join("")}</span></span>
+  </button>`}
 projects.forEach((p,i)=>{
-  const el=document.createElement("article");el.className="glass pcard reveal";
-  el.innerHTML=`<div class="no">${p.no}</div><div class="ican">${esc(p.ican)}</div>
+  if(i<5){
+  const w=document.createElement("div");w.className="warp-card";
+  w.innerHTML=`<article class="glass pcard reveal"><div class="no">${p.no}</div><div class="ican">${esc(p.ican)}</div>
   <div class="meta">${esc(p.code)}</div><h3>${esc(p.title)}</h3><div class="meta" style="color:var(--muted)">${esc(p.meta)}</div>
   <p>${esc(p.summary)}</p>
   <div class="metrics">${p.m.map(x=>`<div><div class="v">${esc(x[0])}</div><div class="k">${esc(x[1])}</div></div>`).join("")}</div>
   <div class="kw"><span class="kw-l">Focus:</span> ${p.chips.map(esc).join(" · ")}</div>
   <div class="tools"><span class="kw-l">Methods &amp; tools</span>${p.tools.map(c=>`<span class="tool">${esc(c)}</span>`).join("")}</div>
-  <button class="evf" type="button" data-i="${i}" aria-label="View case study and ${p.ev.length} evidence files: ${esc(p.title)}">
-    <span class="evf-back"></span>
-    ${p.ev.slice(0,3).map((e,k)=>`<span class="evf-file" style="--k:${k};--n:${Math.min(p.ev.length,3)}"><img loading="lazy" src="${e[0]}" alt=""></span>`).join("")}
-    <span class="evf-flap"><span class="evf-glint"></span><span class="evf-txt"><b>View case study →</b><span class="evf-n">${p.ev.length} evidence files inside</span></span><span class="evf-pips">${p.ev.map(()=>"<i></i>").join("")}</span></span>
-  </button>`;
-  (i<6?grid:document.getElementById("cryptoGrid")).appendChild(el);
+  ${folder(p,i)}</article>`;
+  grid.appendChild(w);
+  }else{
+  const el=document.createElement("article");el.className="glass pcard mini reveal";
+  el.innerHTML=`<div class="no">${p.no} <span class="mini-code">${esc(p.code)}</span></div><h3>${esc(p.title)}</h3>
+  <div class="mini-m"><span class="v">${esc(p.m[0][0])}</span> <span class="k">${esc(p.m[0][1])}</span></div>
+  <div class="tools">${p.tools.slice(0,3).map(c=>`<span class="tool">${esc(c)}</span>`).join("")}</div>
+  ${folder(p,i,true)}`;
+  miniGrid.appendChild(el);
+  }
 });
 const modal=document.getElementById("modal"),mBody=document.getElementById("mBody");let lastFocus=null,curP=0;
 function list(a){return `<ul class="clean">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`}
@@ -199,7 +209,7 @@ modal.addEventListener("click",e=>{if(e.target===modal)closeModal()});
 const lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
 let lbList=[],lbIdx=0;
 function showLB(){const im=lbList[lbIdx];lbImg.src=im.dataset.full;lbImg.alt=im.alt;lbCap.textContent=im.dataset.cap||im.alt;document.getElementById("lbCount").textContent=lbList.length>1?(lbIdx+1)+" / "+lbList.length:"";["lbPrev","lbNext"].forEach(id=>document.getElementById(id).style.display=lbList.length>1?"":"none")}
-function openLB(img){const g=img.closest(".gallery,.wall,.proof,.mcover");lbList=g?[...g.querySelectorAll("img[data-full]")]:[img];if(img.closest(".mcover"))lbList=[img];lbIdx=Math.max(0,lbList.indexOf(img));showLB();lb.classList.add("open");document.getElementById("lbClose").focus()}
+function openLB(img){const g=img.closest(".gallery,.wall,.proof,.mcover,.ist-frame");lbList=g?[...g.querySelectorAll("img[data-full]")]:[img];if(img.closest(".mcover"))lbList=[img];lbIdx=Math.max(0,lbList.indexOf(img));showLB();lb.classList.add("open");document.getElementById("lbClose").focus()}
 function stepLB(d){if(lbList.length<2)return;lbIdx=(lbIdx+d+lbList.length)%lbList.length;showLB()}
 document.getElementById("lbPrev").onclick=e=>{e.stopPropagation();stepLB(-1)};
 document.getElementById("lbNext").onclick=e=>{e.stopPropagation();stepLB(1)};
@@ -272,3 +282,65 @@ function initBgm(){if(!sb.hidden)return;sb.hidden=false;hook();tryPlay()}
 bgm.addEventListener("loadedmetadata",initBgm);if(bgm.readyState>=1)initBgm();
 bgm.addEventListener("play",setBtn);bgm.addEventListener("pause",setBtn);
 sb.onclick=e=>{e.stopPropagation();if(bgm.paused){userMuted=false;bgm.play().catch(()=>{})}else{userMuted=true;unhook();bgm.pause()}};
+
+// warp carousels: cards inside the view stay flat; cards past the edges curl outward (concave), so readers see there is more to scroll
+(function(){
+  const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll(".warp").forEach(root=>{
+    const track=root.querySelector(".warp-track"),cnt=root.querySelector(".warp-count"),bar=root.querySelector(".warp-prog i"),btns=root.querySelectorAll(".warp-nav");
+    const strong=root.dataset.warp==="strong",flat=strong?.62:.66,maxD=strong?46:15,fade=strong?.4:.15;
+    let raf=0;
+    const cards=()=>[...track.children];
+    function paint(){
+      raf=0;const W=track.clientWidth,sl=track.scrollLeft,mid=W/2,cs=cards();let best=0,bd=1e9;
+      cs.forEach((c,k)=>{
+        const cx=c.offsetLeft-track.offsetLeft+c.offsetWidth/2-sl,d=(cx-mid)/mid,ad=Math.abs(d);
+        const left=c.offsetLeft-track.offsetLeft-sl; if(left>-8&&Math.abs(left)<bd){bd=Math.abs(left);best=k}
+        if(rm){c.style.transform="";c.style.opacity="";return}
+        const e=Math.min(1.2,Math.max(0,(ad-flat)/(1-flat))),sg=Math.sign(d)||1;
+        c.style.transformOrigin=sg>0?"0% 50%":"100% 50%";
+        c.style.transform=e>0?`rotateY(${(-sg*e*maxD).toFixed(2)}deg) scale(${(1+e*(strong?.05:.015)).toFixed(3)})`:"";
+        c.style.opacity=(1-Math.min(1,e)*fade).toFixed(3);
+        c.style.filter=strong&&e>.08?`blur(${(e*1.4).toFixed(2)}px)`:"";
+      });
+      const max=track.scrollWidth-W;
+      if(sl>=max-4)best=cs.length-1;
+      if(cnt)cnt.textContent=String(best+1).padStart(2,"0")+" / "+String(cs.length).padStart(2,"0");
+      if(bar){const vis=Math.min(100,W/track.scrollWidth*100);bar.style.width=vis+"%";bar.style.marginLeft=(max>0?sl/max*(100-vis):0)+"%"}
+      if(btns.length){btns[0].disabled=sl<=4;btns[1].disabled=sl>=max-4}
+    }
+    const req=()=>{if(!raf)raf=requestAnimationFrame(paint)};
+    track.addEventListener("scroll",req,{passive:true});addEventListener("resize",req);
+    if("ResizeObserver"in window)new ResizeObserver(req).observe(track);
+    btns.forEach(b=>b.addEventListener("click",()=>{const c=cards()[0],gap=parseFloat(getComputedStyle(track).columnGap)||22;track.scrollBy({left:+b.dataset.dir*(c.offsetWidth+gap),behavior:rm?"auto":"smooth"})}));
+    // drag to scroll with a mouse (touch and trackpads scroll natively)
+    let down=null,moved=false;
+    track.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"||e.button!==0)return;down={x:e.clientX,sl:track.scrollLeft};moved=false});
+    addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-down.x;if(Math.abs(dx)>6){moved=true;track.classList.add("drag")}if(moved)track.scrollLeft=down.sl-dx});
+    addEventListener("pointerup",()=>{if(!down)return;down=null;if(moved){track.classList.remove("drag");const cs=cards(),sl=track.scrollLeft;let t=cs[0];cs.forEach(c=>{if(Math.abs(c.offsetLeft-track.offsetLeft-sl)<Math.abs(t.offsetLeft-track.offsetLeft-sl))t=c});track.scrollTo({left:t.offsetLeft-track.offsetLeft,behavior:"smooth"})}});
+    track.addEventListener("click",e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+    paint();
+  });
+})();
+
+// internship sticky story: the active step is the last one whose top has passed the reading line; the pinned frame shows its diagram
+(function(){
+  document.querySelectorAll("[data-ist]").forEach(root=>{
+    const steps=[...root.querySelectorAll(".ist-step")],imgs=[...root.querySelectorAll(".ist-frame img")],cnt=root.querySelector(".ist-count"),frame=root.querySelector(".ist-frame"),track=root.querySelector(".ist-list");
+    const mq=matchMedia("(max-width:900px)");let cur=0,raf=0;
+    function line(){if(!mq.matches)return innerHeight*.5;const b=frame.getBoundingClientRect().bottom;return b+(innerHeight-b)*.4}
+    function upd(){
+      raf=0;const L=line();let a=0;
+      steps.forEach((s,k)=>{if(s.getBoundingClientRect().top<L)a=k});
+      if(a!==cur){cur=a;
+        steps.forEach((s,k)=>{s.classList.toggle("on",k===a);s.classList.toggle("past",k<a)});
+        imgs.forEach((m,k)=>m.classList.toggle("on",k===a));
+        if(cnt)cnt.textContent=String(a+1).padStart(2,"0")+" / "+String(steps.length).padStart(2,"0");
+      }
+      const r=track.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/Math.max(1,r.height-steps[steps.length-1].offsetHeight*.5)));
+      root.style.setProperty("--p",p.toFixed(3));
+    }
+    addEventListener("scroll",()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});
+    addEventListener("resize",upd);upd();
+  });
+})();
