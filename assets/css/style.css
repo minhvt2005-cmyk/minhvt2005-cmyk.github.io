@@ -333,3 +333,9 @@ html[data-theme="light"] .diagram figcaption{color:#C9C0CC}
 /* keep nav buttons on one line at medium widths */
 .pill,.sound,.links a{white-space:nowrap}
 @media (max-width:1180px) and (min-width:861px){.links a{padding:8px 9px;font-size:13.5px}.nav .pill.primary{padding:10px 14px}}
+.gallery.feat figure:first-child{grid-column:span 2;grid-row:span 2}
+.gallery.feat figure:first-child img{height:368px}
+@media (max-width:720px){.gallery.feat figure:first-child{grid-column:span 2;grid-row:auto}.gallery.feat figure:first-child img{height:220px}}
+.wall figure.mat{grid-column:span 2}
+.wall figure.mat img{height:150px}
+@media (max-width:720px){.wall figure.mat{grid-column:span 3}}
