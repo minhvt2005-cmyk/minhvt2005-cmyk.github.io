@@ -146,18 +146,17 @@ const projects=[
 const grid=document.getElementById("projectGrid");
 projects.forEach((p,i)=>{
   const el=document.createElement("article");el.className="glass pcard reveal";
-  el.innerHTML=`<button class="evf" type="button" data-i="${i}" aria-label="Open case study and ${p.ev.length} evidence files: ${esc(p.title)}">
-    <span class="evf-back"></span>
-    ${p.ev.slice(0,3).map((e,k)=>`<span class="evf-file" style="--k:${k};--n:${Math.min(p.ev.length,3)}"><img loading="lazy" src="${e[0]}" alt=""></span>`).join("")}
-    <span class="evf-flap"><span class="evf-glint"></span><span class="evf-txt"><b>Evidence</b><span class="evf-n">${p.ev.length} files</span></span><span class="evf-pips">${p.ev.map(()=>"<i></i>").join("")}</span><span class="evf-open">Open ↗</span></span>
-  </button>
-  <div class="no">${p.no}</div><div class="ican">${esc(p.ican)}</div>
+  el.innerHTML=`<div class="no">${p.no}</div><div class="ican">${esc(p.ican)}</div>
   <div class="meta">${esc(p.code)}</div><h3>${esc(p.title)}</h3><div class="meta" style="color:var(--muted)">${esc(p.meta)}</div>
   <p>${esc(p.summary)}</p>
   <div class="metrics">${p.m.map(x=>`<div><div class="v">${esc(x[0])}</div><div class="k">${esc(x[1])}</div></div>`).join("")}</div>
   <div class="kw"><span class="kw-l">Focus:</span> ${p.chips.map(esc).join(" · ")}</div>
   <div class="tools"><span class="kw-l">Methods &amp; tools</span>${p.tools.map(c=>`<span class="tool">${esc(c)}</span>`).join("")}</div>
-  <button class="pill ghost more" data-i="${i}" style="margin-top:14px">View case study →</button>`;
+  <button class="evf" type="button" data-i="${i}" aria-label="View case study and ${p.ev.length} evidence files: ${esc(p.title)}">
+    <span class="evf-back"></span>
+    ${p.ev.slice(0,3).map((e,k)=>`<span class="evf-file" style="--k:${k};--n:${Math.min(p.ev.length,3)}"><img loading="lazy" src="${e[0]}" alt=""></span>`).join("")}
+    <span class="evf-flap"><span class="evf-glint"></span><span class="evf-txt"><b>View case study →</b><span class="evf-n">${p.ev.length} evidence files inside</span></span><span class="evf-pips">${p.ev.map(()=>"<i></i>").join("")}</span></span>
+  </button>`;
   (i<6?grid:document.getElementById("cryptoGrid")).appendChild(el);
 });
 const modal=document.getElementById("modal"),mBody=document.getElementById("mBody");let lastFocus=null,curP=0;

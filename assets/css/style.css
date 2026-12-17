@@ -388,3 +388,10 @@ html[data-theme="light"] .cap.face::after{background:linear-gradient(135deg,rgba
 @media (hover:none){.pcard.in .evf-file{transform:translateY(-6px) rotate(calc((var(--k) - (var(--n) - 1)/2)*5deg))}.evf-open{opacity:1;transform:none}}
 @media (max-width:720px){.evf{height:160px}.evf-file{height:104px}}
 @media (prefers-reduced-motion:reduce){.evf-file,.evf-flap,.evf-open,.evf-glint{transition:none!important}.evf-file{transform:none!important}}
+
+/* folder is now the card's call to action, at the bottom */
+.pcard .tools{margin-bottom:22px}
+.pcard .evf{margin:auto 0 0}
+.evf:hover .evf-txt b,.evf:focus-visible .evf-txt b{color:#ED9E59}
+.evf-txt b{transition:color .25s}
+.evf:focus:not(:focus-visible){outline:none}
